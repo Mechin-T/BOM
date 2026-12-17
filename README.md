@@ -1,8 +1,22 @@
-# BOM GA & Spool 4.1.5 cho Inventor 2024
+# BOM GA & Spool 4.1.6 cho Inventor 2024
 
-**[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.5/downloads/BOM-4.1.5.zip)**
+**[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.6/downloads/BOM-4.1.6.zip)**
 
 Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_GA.cmd. Cần .NET Framework 4.8. Các tệp ở thư mục gốc của kho thuộc bản cũ. Nếu đang chỉnh bảng ở bản cũ, hãy lưu Excel trước khi chuyển phiên bản. Gói này không kèm cài đặt cá nhân.
+
+## Cách đọc màu trong bảng
+
+- Dòng đang chọn có nền xanh dương. Ô Chọn có dấu tích cho biết dòng được đưa vào BOM.
+- Vạch màu ở cột Dãy STT dùng để phân biệt các dãy. Tên dãy vẫn hiển thị bên cạnh.
+- Cột Trạng thái dùng xanh lá cho Mới, vàng cho Đã đổi, tím cho Khóa và đỏ hồng cho Xung đột. Dấu gạch ngang nghĩa là chưa có trạng thái nổi bật.
+- Bấm Thay đổi để xem chi tiết. Nếu có xung đột, kiểm tra dữ liệu và chọn nguồn trước khi ghi.
+- Vào Giao diện để đổi giữa Sáng và Tối.
+
+### Bảng mẫu trên Mono
+
+![Bảng BOM tối](previews/4.1.6/dark.png)
+
+![Bảng BOM sáng](previews/4.1.6/light.png)
 
 ## Khi thay đổi mô hình trong Inventor
 
@@ -20,4 +34,4 @@ STT trong dãy liên kết có thể được tính lại theo quy tắc dãy. K
 
 SHA-256
 
-6df7be0de633f52481c599bd4e1260e46b33b1cd5e8a30880c104bfaa972bca5  downloads/BOM-4.1.5.zip
+853d9e23ee5eef95c4224261fd55987f70d9c29e8b969075eb9ae59136ad3ba7  downloads/BOM-4.1.6.zip
