@@ -1,8 +1,17 @@
-# BOM GA & Spool 4.1.8 cho Inventor 2024
+# BOM GA & Spool 4.1.9 cho Inventor 2024
 
-[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.8/downloads/BOM-4.1.8.zip)
+[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.9/downloads/BOM-4.1.9.zip)
 
 Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_GA.cmd. Cần .NET Framework 4.8. Các tệp ở thư mục gốc của kho thuộc bản cũ. Nếu đang chỉnh bảng ở bản cũ, hãy lưu Excel trước khi chuyển phiên bản. Gói này không kèm cài đặt cá nhân.
+
+## Part ảo trung tính
+
+- Chọn một dòng và bấm Tạo part ảo. Dòng mới được chèn bên dưới trong cùng dãy STT, QTY ban đầu bằng 1 và có mã riêng trong assembly.
+- Part Number và mô tả đang hiển thị được lấy một lần. Toàn bộ mô tả nằm trong ô Spec (Quy cách nhập tay). Ví dụ khi đổi Pipe thành Plate, thay cả nội dung Spec bằng quy cách tấm. Nếu chỉ đổi tên, mô tả vẫn giữ nguyên để bạn sửa tiếp.
+- Không sao chép trường chiều dài, vật liệu, Schedule, vị trí hay số lượng của mẫu. Những thông tin đó nếu có trong mô tả ban đầu chỉ là chữ. Dòng mới vẫn cần tên và mô tả. Không tự áp điều kiện riêng của Pipe hoặc Valve theo tên.
+- Kiểm tra Xem trước, Nhập BOM rồi lưu assembly và Excel. Tạo part ảo vẫn thêm một đối tượng trong Inventor. Không tạo file .ipt. Các part ảo cũ giữ cấu trúc đã lưu.
+- Các ca thử đổi kiểu viết hoa đường dẫn đã giữ QTY. Nếu số lượng part ảo trên Excel không khớp bản ghi liên kết, ứng dụng dừng đọc và báo vị trí. Hãy dùng bản sao lưu đúng.
+- Đã qua 87 lượt kiểm tra bằng dữ liệu mô phỏng cho part ảo mới. Chưa xác minh trực tiếp việc tạo đối tượng trên Inventor 2024. Hãy thử trên bản sao.
 
 ## Sửa QTY part ảo
 
@@ -37,4 +46,4 @@ STT trong dãy liên kết có thể được tính lại theo quy tắc dãy. K
 
 SHA-256
 
-9ac22f3fe160730113f4a76632f8c196c71f144440cb306f1e59aca5f6db6b16  downloads/BOM-4.1.8.zip
+9e75e7a1fecef2f17108ce144eadf67fba14043a616821cf4275666683639166  downloads/BOM-4.1.9.zip
