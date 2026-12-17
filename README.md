@@ -1,22 +1,22 @@
-# BOM GA & Spool 4.1.6 cho Inventor 2024
+# BOM GA & Spool 4.1.7 cho Inventor 2024
 
-**[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.6/downloads/BOM-4.1.6.zip)**
+**[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.7/downloads/BOM-4.1.7.zip)**
 
 Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_GA.cmd. Cần .NET Framework 4.8. Các tệp ở thư mục gốc của kho thuộc bản cũ. Nếu đang chỉnh bảng ở bản cũ, hãy lưu Excel trước khi chuyển phiên bản. Gói này không kèm cài đặt cá nhân.
 
 ## Cách đọc màu trong bảng
 
 - Dòng đang chọn có nền xanh dương. Ô Chọn có dấu tích cho biết dòng được đưa vào BOM.
-- Vạch màu ở cột Dãy STT dùng để phân biệt các dãy. Tên dãy vẫn hiển thị bên cạnh.
-- Cột Trạng thái dùng xanh lá cho Mới, vàng cho Đã đổi, tím cho Khóa và đỏ hồng cho Xung đột. Dấu gạch ngang nghĩa là chưa có trạng thái nổi bật.
+- Mỗi dòng có nền theo màu dãy STT. Vạch bên cạnh tên dãy hiển thị màu gốc.
+- Trong bảng chính, Mới và Đã đổi chỉ là nhãn. Ô Trạng thái có nền tím khi khóa, đỏ hồng khi còn xung đột. Sau khi xử lý xong, ô trở về màu dãy. Nếu dòng vẫn được bôi chọn, chuyển sang dòng khác để thấy màu dãy.
 - Bấm Thay đổi để xem chi tiết. Nếu có xung đột, kiểm tra dữ liệu và chọn nguồn trước khi ghi.
 - Vào Giao diện để đổi giữa Sáng và Tối.
 
 ### Bảng mẫu trên Mono
 
-![Bảng BOM tối](previews/4.1.6/dark.png)
+![Bảng BOM tối](previews/4.1.7/dark.png)
 
-![Bảng BOM sáng](previews/4.1.6/light.png)
+![Bảng BOM sáng](previews/4.1.7/light.png)
 
 ## Khi thay đổi mô hình trong Inventor
 
@@ -34,4 +34,4 @@ STT trong dãy liên kết có thể được tính lại theo quy tắc dãy. K
 
 SHA-256
 
-853d9e23ee5eef95c4224261fd55987f70d9c29e8b969075eb9ae59136ad3ba7  downloads/BOM-4.1.6.zip
+eb4b0836b35586c4d0f6128cd9c17dfd73a1b50556ac7fb940c115271dbc07c8  downloads/BOM-4.1.7.zip
