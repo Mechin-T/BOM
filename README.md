@@ -1,8 +1,16 @@
-# BOM GA & Spool 4.1.10 cho Inventor 2024
+# BOM GA & Spool 4.1.11 cho Inventor 2024
 
-[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.10/downloads/BOM-4.1.10.zip)
+[Tải ZIP cho Windows x64](https://github.com/Mechin-T/BOM/raw/refs/heads/bom-v4.1.11/downloads/BOM-4.1.11.zip)
 
 Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_GA.cmd. Cần .NET Framework 4.8. Các tệp ở thư mục gốc của kho thuộc bản cũ. Nếu đang chỉnh bảng ở bản cũ, hãy lưu Excel trước khi chuyển phiên bản. Gói này không kèm cài đặt cá nhân.
+
+## Bỏ qua cảnh báo
+
+1. Tích Chọn ở bảng BOM cho các dòng cần ghi. Bấm Bỏ qua… ở khung cảnh báo để xem từng dòng. Có thể mở lại sau khi đã bỏ qua hết cảnh báo.
+2. Tích ô Bỏ qua ở dòng thiếu thông tin cho phép, hoặc bấm Chọn hết. Bấm Bỏ qua và tạo backup. Công cụ lưu bản sao trước khi chấp nhận. Sau đó bấm Xem trước và duyệt lại.
+3. Dấu — nghĩa là dòng chưa tích Chọn, đã đủ thông tin hoặc cần sửa lỗi trước. Xem cột cuối và bấm Đến dòng. Khi không có dòng hợp lệ, chương trình ẩn nút tạo backup và hiển thị lý do.
+4. Bật lại cảnh báo hủy việc bỏ qua đã áp dụng. Nút này chỉ sáng khi có lần bỏ qua đang hiệu lực. Thao tác Bỏ qua giữ nguyên dòng trong BOM. Muốn loại một dòng khỏi lần ghi, bỏ tích Chọn ở bảng chính.
+5. Cần xử lý khóa, xung đột dữ liệu, thiếu Part Number hoặc mô tả và lỗi chiều dài trước khi ghi.
 
 ## Tạo nháp và ghi vào Inventor
 
@@ -10,7 +18,7 @@ Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_
 2. Sửa Part Number, Spec và QTY. Ctrl+Z để hoàn tác. Có thể mở menu Dãy STT trên dòng nháp và chọn Bỏ part ảo nháp. Lưu Excel nếu muốn đóng phần mềm và tiếp tục sau. Dòng nháp đã tích Chọn cũng xuất hiện trên tab Spool khi lưu Excel. Kiểm tra trước khi gửi bảng cho người khác.
 3. Tích Chọn các dòng cần ghi. Bấm Xem trước BOM chính để xem danh sách part ảo sẽ tạo, bấm Duyệt tạo rồi Nhập BOM. Đóng cửa sổ xem trước sẽ không tạo part. Lệnh ghi riêng thuộc tính một dòng dành cho part đã có.
 4. Lưu assembly trong Inventor sau khi ghi thành công. Phần mềm sẽ thử lưu Excel sau khi Nhập BOM. Nếu Excel báo lỗi, giữ bảng, lưu Excel lại và kiểm tra trước khi đóng. Dòng bỏ chọn vẫn là nháp. Khi mở lại, cần dùng đúng assembly và Excel tương ứng.
-5. Dùng phiên bản 4.1.10 để mở Excel có dòng nháp. Bản cũ chưa hiểu dấu nháp. Dòng đã tạo thật ở phiên bản cũ vẫn là part thật trong assembly, phần mềm không tự xóa.
+5. Dùng phiên bản 4.1.11 để mở Excel có dòng nháp. Các bản trước 4.1.10 chưa hiểu dấu nháp. Dòng đã tạo thật ở phiên bản cũ vẫn là part thật trong assembly, phần mềm không tự xóa.
 
 ## Part ảo trung tính
 
@@ -29,7 +37,9 @@ Giải nén gói mới vào thư mục riêng và mở CHAY_BOM.cmd hoặc CHAY_
 - Thao tác sửa QTY chỉ áp dụng cho bảng và Excel. Số vị trí trong Inventor, Parts List, balloon và chiều dài ống được giữ nguyên.
 - Bản thử đã qua 127 lượt kiểm tra QTY gồm logic, giao diện và tệp Excel mẫu trên Mono. Nên thử với bản sao trước.
 
-## Kiểm thử bản 4.1.10
+## Kiểm thử bản 4.1.11
+
+Đã qua 71 lượt kiểm tra riêng về Bỏ qua trên Spool và GA. Nhóm R3523Checks đạt đủ 26 bước. Tổng cộng 27/52 nhóm hồi quy hoàn tất trên Mono. Các nhóm còn lại cần xác minh thêm.
 
 Đã qua 124 lượt kiểm tra luồng nháp, gồm mô phỏng trạng thái sau ghi và khi lỗi, giao diện trên Mono và đọc tệp XLSX mẫu. Không chạy trực tiếp Autodesk Inventor hoặc Excel COM. Bộ kiểm thử tổng còn dừng khi vẽ giao diện trên Linux. Thử trên một bản sao dự án trước.
 
@@ -57,4 +67,4 @@ STT trong dãy liên kết có thể được tính lại theo quy tắc dãy. K
 
 SHA-256
 
-11d2aaea09beb3f56daf221a07d1c2d81a1abcb667ef8e1babc59395cde7ce4e  downloads/BOM-4.1.10.zip
+beaedc95b5f9973e9c5593a73e40709166095523fce4147792e836fd59a6f85d  downloads/BOM-4.1.11.zip
